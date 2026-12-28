@@ -1,0 +1,17 @@
+{
+ "name": "semi3d_hssda",
+ "group": "P4_SEMI3D",
+ "stage": "S-train",
+ "verdict": "fail",
+ "reason": "not above the 10 % supervised reference",
+ "metric": "val mAP (3 classes, centre distance < 1 m)",
+ "value": 0.5861,
+ "chance": 0.6303,
+ "first10_loss": 2.46367,
+ "last10_loss": 0.61665,
+ "gpu_h": 0.162,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-28 21:04",
+ "notes": "HSSDA (Liu et al. 2023): two dynamic thresholds; high boxes supervise, ambiguous boxes supervise with their score as weight, their surroundings are not used as background; strong view = shuffled ground patches; class AP [0.86, 0.512, 0.387], reference [0.848, 0.58, 0.462]; 300 labelled / 2700 unlabelled scans, 12000 steps, 417769 pseudo boxes; peak VRAM 2.3 GiB; seed 777"
+}
